@@ -1,0 +1,55 @@
+# ========================
+# Fichiers/Dossiers Django
+# ========================
+
+# Base de données SQLite (locale)
+db.sqlite3
+
+# Migrations compilées Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Dossiers d'environnement virtuel
+env/
+venv/
+.venv/
+
+# Fichiers de configuration locaux
+*.env
+.env.*
+
+# ========================
+# IDE et éditeurs de code
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Logs et fichiers temporaires
+# ========================
+*.log
+*.pot
+*.mo
+*.pyc
+__pycache__/
+tmp/
+temp/
+*.pid
+
+# ========================
+# Cache et fichiers générés
+# ========================
+staticfiles/
+media/
+*.sqlite3
+*.db
+
+# ========================
+# Config système
+# ========================
+.DS_Store
+Thumbs.db
